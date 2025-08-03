@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silvanos's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Silvano otieno | portofolio</div>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">&#9776;</label>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="image-container">
+                    <div class="profile-frame">
+                        <img src="img1.png.jpg" alt="Silvano's Profile Picture" class="profile-img" height="150px">
+                        <div class="image-overlay">
+                            <div class="social-links">
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                                <a href="#"><i class="fab fa-github"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="decoration-circle circle-1"></div>
+                    <div class="decoration-circle circle-2"></div>
+                    <div class="decoration-circle circle-3"></div>
+                </div>
+                <div class="about-text">
+                    <h1>Hi, I'm <span class="highlight">Silvano otieno</span></h1>
+                    <h3>Full Stack Developer | Event Manager</h3>
+                    <p>I specialize in creating beautiful, functional websites and applications. With 5 years of experience in web development, I bring both technical expertise and creative problem-solving to every project.</p>
+                    <div class="about-details">
+                        <p><i class="fas fa-map-marker-alt"></i>Nairobi, Kenya</p>
+                        <p><i class="fas fa-envelope"></i> silvanootieno44@gmail.com</p>
+                        <p><i class="fas fa-phone"></i> (+254) 746170866</p>
+                    </div>
+                    <a href="Silvano_CV.pdf" class="btn" download>
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                    <div class="skill-level">
+                        <div class="level-bar" style="width: 95%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                    <div class="skill-level">
+                        <div class="level-bar" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <div class="skill-level">
+                        <div class="level-bar" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                    <div class="skill-level">
+                        <div class="level-bar" style="width: 80%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>Bachelor of Arts in Computer Science</h3>
+                <p class="institution">University of Nairobi</p>
+                <p class="duration">2020 - 2024</p>
+                <p>Specialized in Software Engineering and Web Development</p>
+            </div>
+            <div class="education-item">
+                <h3>Advanced Web Development Certification</h3>
+                <p class="institution">Power learn project</p>
+                <p class="duration">2025 - 2026</p>
+                <p>Completed intensive 6-month program focusing on modern web technologies</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="img2.jpg" style="background-image: url('project1.jpg');"></div>
+                    <div class="project-info">
+                        <h3>EVENTS</h3>
+                        <p>Event Management project</p>
+                        <a href="#" class="btn">View Project</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="" style="background-image: url('project2.jpg');"></div>
+                    <div class="project-info">
+                        <h3>Task Management App</h3>
+                        <p>Productivity application built with React Native</p>
+                        <a href="#" class="btn">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; <span id="year">2025</span> Silvano otieno. All rights reserved.</p>
+    </footer>
+</body>
+</html>
